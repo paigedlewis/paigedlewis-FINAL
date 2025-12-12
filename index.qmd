@@ -1,11 +1,24 @@
 ---
-title: "paigedlewis"
+image: www/Lewis_Headshot.jpg
+about: 
+  template: marquee
+  image-shape: round
+  image-width: 15cm
+  links: 
+    - text: LinkedIn
+      href: https://www.linkedin.com/in/paige-lewis12/
+    - text: GitHub
+      href: https://github.com/paigedlewis
+    - text: Email 
+      href: mailto:paigelew@colostate.edu 
 ---
 
-This is a Quarto website.
+# Hello!
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I'm Paige Lewis. I am a graduate student at Colorado State University pursuing a Professional Science Master's in Ecosystem Science and Sustainability with a focus on Carbon Management. I graduated with my Bachelor of Science from CSU in Ecosystem Science and Sustainability with a minor in Construction Management.
 
-```{r}
-1 + 1
-```
+I have a strong interest in green building. Construction practices lead to significant pollution and greenhouse gas emissions. LEED and other building certification programs encourage the use of sustainable practices in the design and construction of buildings.
+
+I am also interested in soil ecology and research. Most of my professional experience has been in soil research, involving both lab- and field-based work. Currently, I work as a Research Associate for the Soil Innovation Laboratory (SoIL) at CSU. SoIL processes and analyzes soils from around the world with the main focuses being soil organic matter and soil health.
+
+I enjoy educating others about the importance of sustainable practices, as well as spending much of my time outdoors. I grew up spending much of my time in nature. My favorite memories include camping trips with my family who taught me to appreciate the beauty and purity of our planet. It is my mission to give back to the planet by applying my knowledge of the environment and sustainability into my future career. I look forward to learning and gaining more experience along the way.

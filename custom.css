@@ -1,0 +1,73 @@
+/* Earthy terracotta navbar styling */
+.navbar {
+  background-color: #4A6741 !important; /* terracotta/clay */
+}
+
+.navbar-brand, .navbar-nav .nav-link {
+  color: #F5F1E8 !important; /* cream/off-white text */
+}
+
+.navbar-nav .nav-link:hover {
+  color: #FFE4D6 !important; /* light peach on hover */
+}
+
+.navbar-nav .active > .nav-link {
+  color: #FFFFFF !important; /* white for active page */
+}
+
+/* Override header colors for this page only */
+h1, h2, h3, h4, h5, h6 {
+  color: #AB5B3D !important;
+  font-weight: bold !important;
+}
+
+/* Style about page buttons with earthy colors */
+.about-links .about-link {
+  background-color: #899D5E !important; /* forest green */
+  color: #F5F1E8 !important; /* cream text */
+  border: none !important;
+  padding: 10px 20px !important;
+  border-radius: 8px !important;
+  font-weight: bold !important;
+  transition: all 0.3s ease !important;
+}
+
+.about-links .about-link:hover {
+  background-color: #4A6741 !important; /* lighter green on hover */
+  transform: translateY(-2px) !important; /* slight lift effect */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2) !important;
+}
+
+/* Pinterest-style photo collage */
+.photo-grid {
+  column-count: 3;
+  column-gap: 15px;
+  margin: 20px 0;
+}
+
+.photo-grid img {
+  width: 100%;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.photo-grid img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+  .photo-grid {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 480px) {
+  .photo-grid {
+    column-count: 1;
+  }
+}
