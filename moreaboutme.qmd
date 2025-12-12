@@ -1,0 +1,30 @@
+---
+about: 
+  template: marquee
+  image-shape: rectangle
+  image-width: 18cm
+---
+
+## Photo Gallery
+
+::: photo-grid
+![](www/photo1.jpeg) ![](www/photo2.jpeg) ![](www/photo3.jpeg) ![](www/photo4.jpeg) ![](www/photo5.jpeg) ![](www/photo6.jpeg) ![](www/photo7.jpeg) ![](www/photo8.jpeg) ![](www/photo9.jpeg) ![](www/photo10.jpeg) ![](www/photo11.jpeg) ![](www/photo12.jpeg) ![](www/photo13.jpeg) ![](www/photo14.jpeg) ![](www/photo15.jpeg) ![](www/photo16.jpeg) ![](www/photo17.jpeg) ![](www/photo18.jpeg) ![](www/photo19.jpeg) ![](www/photo20.jpeg) ![](www/photo21.jpeg) ![](www/photo22.jpg) ![](www/photo23.jpg)
+:::
+
+## A Bit About Me!
+
+In my free time I enjoy
+
+-   Crafting - I love macrame, painting and drawing
+
+-   The outdoors - hiking, camping, and enjoying sunshine
+
+-   Cooking and baking - my favorite recipes recently include chicken gnocchi soup and chocolate mousse
+
+-   Spending time with friends, family and my pets
+
+-   Listening to music and audio books - psychological thrillers are my favorite
+
+-   Traveling - I love visiting National Parks
+
+#### 
