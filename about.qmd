@@ -1,5 +1,5 @@
 ---
-image: www/Paige_Headshot2026.png
+image: www/PaigeLewis_SoilSampling1.png
 about: 
   template: marquee
   image-shape: rectangle
